@@ -1,6 +1,6 @@
 [package]
 name = "libmimalloc-sys3"
-version = "0.1.58"
+version = "0.1.59"
 authors = [
     "Octavian Oncescu <octavonce@gmail.com>",
     "Mnwa <mihan@panfilov.biz>",
